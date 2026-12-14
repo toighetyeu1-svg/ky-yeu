@@ -1,0 +1,53 @@
+DEAR US — WEBSITE THIỆP MỜI KỶ YẾU (BẢN DEMO)
+
+1) CÁCH CHẠY NHANH
+- Giải nén file ZIP.
+- Mở thư mục ky-yeu-studio.
+- Nhấp đúp index.html để mở bằng Chrome/Edge.
+- Cần Internet để tải ảnh Unsplash và Google Fonts.
+- Khuyến nghị: mở thư mục bằng VS Code, cài extension "Live Server", nhấn chuột phải index.html > Open with Live Server.
+
+2) CÁCH THÊM NHẠC RIÊNG
+- Chuẩn bị một file nhạc .mp3 mà bạn có quyền sử dụng.
+- Chép file vào thư mục assets (đã có sẵn).
+- Đổi tên file thành: music.mp3
+- Cấu trúc phải giống: assets/music.mp3
+- Mở lại website, bấm nút "TURN MUSIC ON" ở góc dưới bên phải.
+Lưu ý: Trình duyệt thường chặn tự phát nhạc. Vì vậy người xem phải chạm nút bật nhạc; đây là hành vi bình thường.
+Nếu file của bạn tên khác, sửa src="assets/music.mp3" trong index.html cho trùng tên.
+Không nên dùng file nhạc có bản quyền nếu phát hành công khai mà chưa được phép.
+
+3) NHỮNG CHỖ CẦN ĐỔI THÔNG TIN
+Trong index.html, nhấn Ctrl+H để tìm và thay:
+- 12A1
+- 2024—2027
+- Địa điểm tổ chức kỷ yếu
+- 08:00 · 20.05.2027
+- Dress code
+- Link Google Maps (tìm https://maps.google.com)
+
+Trong script.js, sửa ngày đếm ngược:
+const eventDate = new Date('2027-05-20T08:00:00+07:00');
+Định dạng: YYYY-MM-DDTHH:mm:ss+07:00
+
+4) CÁCH THAY ẢNH BẰNG ẢNH LỚP
+Trong index.html tìm các địa chỉ bắt đầu bằng https://images.unsplash.com/
+Thay URL đó bằng đường dẫn ảnh của bạn, ví dụ:
+<img src="assets/anh-lop-1.jpg" alt="Ảnh lớp">
+Sau đó chép ảnh vào thư mục assets.
+Nên dùng ảnh ngang cho ảnh bìa và ảnh tỷ lệ gần vuông cho các khung polaroid.
+
+5) ĐĂNG WEBSITE MIỄN PHÍ
+Có thể dùng GitHub Pages:
+- Tạo tài khoản GitHub nếu chưa có.
+- Tạo repository mới, ví dụ: thiep-ky-yeu.
+- Upload toàn bộ file trong thư mục (index.html, style.css, script.js, assets).
+- Vào Settings > Pages.
+- Chọn Deploy from a branch, chọn branch main và folder /(root), Save.
+- Chờ GitHub cấp đường link Pages.
+Không cần database cho bản thiệp này.
+
+6) GIỚI HẠN BẢN DEMO
+- RSVP chỉ hiện xác nhận ở trình duyệt, chưa gửi dữ liệu cho người tổ chức.
+- Ảnh/font lấy từ Internet nên cần kết nối mạng.
+- Nhạc không tự phát khi vừa mở trang; khách cần bấm nút.
